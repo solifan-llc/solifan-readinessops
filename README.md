@@ -315,6 +315,19 @@ solifan-readinessops/
     └── 35_evidence_impact_validation.sql
 ```
 
+## December 2026 Development Update
+
+ReadinessOps continues to evolve toward a Snowflake Native App for enterprise AI governance and accountable decision management.
+
+The FY27 development effort extends the evidence-to-decision lifecycle through:
+
+- Evidence-linked assessment and reassessment, including revised conditions and comparison of prior decisions.
+- Explicit human review, approval, publication and subsequent action tracking.
+- Role-aware access, traceable source references and repeatable acceptance checks.
+- Native App packaging and validation for eventual marketplace distribution.
+
+The public repository preserves the verified Snowflake CoCo CLI Hackathon finalist demonstration documented above. The separate FY27 Native App candidate is in development; its release and end-to-end acceptance are tracked independently of this demonstration.
+
 ## Current Limitations
 
 - The demonstration data is synthetic and intentionally small.
@@ -322,7 +335,7 @@ solifan-readinessops/
 - Approved legacy Risks are normalized into `READINESS_GAPS`; a dedicated Risk register is not included.
 - Audit history is persistent and application-recorded, but the repository does not claim storage-level immutability.
 - Production use requires environment-specific RBAC, access policies, retention controls, monitoring, and change management.
-- The current deliverable is a deployed Streamlit in Snowflake solution, not yet a Snowflake Native App package.
+- The publicly demonstrated deliverable is the deployed Streamlit in Snowflake solution. The separate Native App candidate has not been released.
 
 ## Public-Safe Disclaimer
 
